@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>幸运大转盘</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="lottery-container">
+    <div class="wheel" id="wheel"></div>
+    <button class="start-btn" onclick="startLottery()">开始抽奖</button>
+  </div>
+  <script src="js/lottery.js"></script>
+</body>
+</html>
